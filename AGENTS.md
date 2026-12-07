@@ -83,6 +83,16 @@ topics/{topic-name}/          kebab-case name
   ```
   ````
   For a short snippet, an inline fenced block is fine.
+- **Exercises (understanding checks) live in the document, not in the chat.** Never quiz the user
+  in the session. Every section page ends with an exercise subsection, `## 연습문제` (the heading in
+  the user's `language`; `## Exercises` in English), holding 2–4 numbered questions on that page's
+  key ideas. Prefer questions answered by a small calculation from the page's numbers, or by a
+  decision the reader would make in practice with the reason why. Avoid yes/no and pure recall.
+  The solutions go on one page, `exercise-solutions.md` (`# Exercise Solutions {#sec:solutions}`,
+  heading in the user's language), with one `##` per section page, in the same order and named
+  after that page's title. Each answer gives the result and the equation or section it rests on.
+  List it in `index.md` after the last section page. If the user answers in the chat, check their
+  answer against the solutions page and fix the page if the answer exposed a gap.
 - **Everything under `topics/` is the user's and is gitignored.** Never commit it.
 
 ## 3. The paper contract: keep the fixed pages consistent
@@ -93,8 +103,10 @@ Whenever a section page changes in a turn, update in the **same turn**:
 3. `abstract.md`: the summary must describe what is actually covered now.
 4. `glossary.md`: add an entry for every newly defined term, edit entries whose meaning changed,
    and remove entries for terms that no longer appear.
+5. Exercises: the changed page's `## 연습문제` still matches what it now teaches, and
+   `exercise-solutions.md` has a matching, correct answer for every question (§2).
 
-Never leave the index, intro, abstract or glossary describing content that isn't there.
+Never leave the index, intro, abstract, glossary or exercises describing content that isn't there.
 
 ### Glossary format
 
@@ -183,6 +195,8 @@ Fine-tuning
 - Make each predicate fit its subject by meaning: "판정은 거리에 기반한다", not "판정은 거리다".
   `tutor review <topic> --agreement` lists the copula sentences to check.
 - Name compared things by what they are (`E-conv`, `E-transformer`), never `E1/E2/E3`.
+- In Korean, every heading is a noun phrase, never a question or a sentence: "무엇이 속도를 사는가?" →
+  "속도에 영향을 미치는 요소" (`skills/clear-writing/SKILL.md` §2, "Headings").
 - No defensive hedging or self-protective disclaimers.
 - Natural phrasing in the target language: no translationese and no made-up idioms.
 - **One written form per technical term**, in one language, across every page of every topic.

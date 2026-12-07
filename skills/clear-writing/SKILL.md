@@ -92,6 +92,22 @@ PDF draws it as a shaded box. Mark the term it explains with `\*` and start the 
 `> \* ` (AGENTS.md §4). A note follows the same writing rules as the body. Keep it short; a
 recap the reader needs to follow the section is a subsection, not a note.
 
+### Headings (Korean: noun phrases only)
+
+In Korean, every heading is a noun phrase (명사형): `#`, `##`, `###` headings in every page,
+including `intro.md` and `exercise-solutions.md`. A heading never ends as a question
+("~나?", "~가?", "~까?") or as a sentence ("~다", "~한다"). Name the subject the section covers instead.
+
+| Don't | Do |
+|---|---|
+| 무엇이 속도를 사는가? | 속도에 영향을 미치는 요소 |
+| 왜 quantization을 따로 공부하나 | Quantization을 따로 공부하는 이유 |
+| 어떤 값들이 scale을 공유하나 | Scale을 공유하는 값의 단위 |
+| Matmul이 granularity를 제한한다 | Matmul이 주는 granularity 제약 |
+
+A heading may end in a noun modified by a clause ("GPU가 지원하는 형식") or use a colon
+("Granularity: scale을 공유하는 값의 단위"). Questions belong in the text below the heading.
+
 ## 3. Short dependency chains
 
 - **Define before use.** Every term and symbol is explained at or before its first appearance in

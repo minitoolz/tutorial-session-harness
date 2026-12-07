@@ -22,5 +22,9 @@ when-to-use: "Explain X more", "why does Y happen?", "add a section on Z", or co
    - `glossary.md`: is there an entry for each newly defined term? Are changed meanings updated
      and terms that are no longer used removed?
    - `index.md`: is every section page listed once, in reading order, with its current title?
-5. **Check understanding.** Ask one short question, or ask the user to restate the new idea.
+   - exercises: does each changed page's `## 연습문제` still fit it, and does
+     `exercise-solutions.md` answer every question correctly?
+5. **Check understanding in the document, not in the chat.** Add or update 1–2 questions in the
+   `## 연습문제` of the page you changed, with answers in `exercise-solutions.md` (AGENTS.md §2,
+   "Exercises"). Don't quiz the user in the session.
 6. **End of turn:** `skills/readability-review`, then `uv run tutor lint <topic>`.
